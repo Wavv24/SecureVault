@@ -18,7 +18,7 @@ Requires **PHP 8+** with `mysqli` and `openssl`, **MySQL/MariaDB**, and **Apache
 
 1. Clone this repository into XAMPP’s `htdocs` folder:
    ```bash
-   git clone https://github.com/NnaroTaruo/SecureVault.git
+   git clone https://github.com/Wavv24/SecureVault.git
    ```
 2. Obtain `database.sql` from the maintainer and import it into a new database. The schema is not included in Git.
 3. Copy [config.example.php](config.example.php) to `config.php`, enter your database settings, and add:
