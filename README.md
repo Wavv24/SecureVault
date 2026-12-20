@@ -20,7 +20,7 @@ Requires **PHP 8+** with `mysqli` and `openssl`, **MySQL/MariaDB**, and **Apache
 
 1. Clone this repository into XAMPP’s `htdocs` folder:
    ```bash
-   git clone https://github.com/NnaroTaruo/SecureVault.git
+   git clone https://github.com/Wavv24/SecureVault.git
    ```
 2. Create an empty database in phpMyAdmin and import [database.example.sql](database.example.sql). It contains tables only; registration creates your categories.
 3. Copy [config.example.php](config.example.php) to `config.php`. Set your database credentials and `SITE_URL` for your installation.
