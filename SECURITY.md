@@ -19,4 +19,4 @@ Authentication request bodies must never be logged. Removing old logs or rewriti
 
 Do not put passwords, vault contents, or exploitation details in public issues. If GitHub shows **Security → Report a vulnerability**, use that private reporting option. Otherwise, open an issue asking the maintainer to arrange a private reporting channel, without describing the vulnerability.
 
-Report ordinary bugs through [GitHub Issues](https://github.com/NnaroTaruo/SecureVault/issues) with sample data and steps to reproduce them.
+Report ordinary bugs through [GitHub Issues](https://github.com/Wavv24/SecureVault/issues) with sample data and steps to reproduce them.
